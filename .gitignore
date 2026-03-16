@@ -1,0 +1,27 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Model artifacts
+models/*.joblib
+
+# Generated data
+data/sentiment_data.csv
+data/sentiment_clean.csv
+data/all_reviews.csv
+
+# OS files
+.DS_Store
+Thumbs.db
